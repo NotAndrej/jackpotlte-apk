@@ -1,0 +1,19 @@
+jackpotlte-apk
+==============
+
+apk repository for the Samsung Galaxy A8 (2018) mainline port (Nura / postmarketOS).
+
+Add it on the device:
+
+    echo "https://notandrej.github.io/jackpotlte-apk/" >> /etc/apk/repositories
+    cp pmos@local-6b13d0a3.rsa.pub /etc/apk/keys/
+    apk update
+
+Packages: linux-samsung-jackpotlte, device-samsung-jackpotlte,
+firmware-samsung-jackpotlte.
+
+Publishing (needs the abuild private key):
+
+    sudo SRC=/var/tmp/pmb-work/packages/edge/aarch64 \
+         ABUILD_KEY=/var/tmp/pmb-work/config_abuild/pmos@local-6b13d0a3.rsa \
+         ./publish.sh
