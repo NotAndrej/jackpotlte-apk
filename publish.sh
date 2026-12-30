@@ -3,7 +3,7 @@
 # Needs root for the Alpine chroot (apk index + abuild-sign).
 #
 #   sudo SRC=/var/tmp/pmb-work/packages/edge/aarch64 \
-#        ABUILD_KEY=/var/tmp/pmb-work/config_abuild/pmos@local-6b13d0a3.rsa \
+#        ABUILD_KEY=/var/tmp/pmb-work/config_abuild/pmos@local-6b34b8f4.rsa \
 #        ./publish.sh
 set -eu
 R=$(cd "$(dirname "$0")" && pwd)
